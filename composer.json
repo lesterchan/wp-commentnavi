@@ -1,6 +1,6 @@
 {
 	"name": "lesterchan/wp-commentnavi",
-	"description": "Adds a more advanced paging navigation for your comments to your WordPress blog",
+	"description": "Adds a more advanced paging navigation for your comments to your WordPress blog.",
 	"type": "wordpress-plugin",
 	"homepage": "https://wordpress.org/plugins/wp-commentnavi/",
 	"license": "GPL-2.0-or-later",

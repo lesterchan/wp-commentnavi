@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP-CommentNavi
  * Plugin URI: https://lesterchan.net/portfolio/programming/php/
- * Description: Adds a more advanced paging navigation for your comments to your WordPress blog
+ * Description: Adds a more advanced paging navigation for your comments to your WordPress blog.
  * Version: 2.0.0
  * Requires at least: 6.8
  * Requires PHP: 8.2
